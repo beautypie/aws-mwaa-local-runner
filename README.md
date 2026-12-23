@@ -1,3 +1,5 @@
+> **Archived 2026-12-23.** Decommissioned after the Shopify migration under DNA1-3717. The repository deployed no infrastructure; CI/CD workflows are manual-dispatch only and must not be run.
+
 ## Note
 Starting from Airflow version 2.9, MWAA has open-sourced the original Docker image used in our production deployments. You can refer to our open-source image repository at https://github.com/aws/amazon-mwaa-docker-images to create a local environment identical to that of MWAA.
 You can also continue to use the MWAA Local Runner for testing and packaging requirements for all Airflow versions supported on MWAA.
